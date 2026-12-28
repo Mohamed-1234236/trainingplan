@@ -1,0 +1,24 @@
+
+# Python cache
+__pycache__/
+*.pyc
+
+
+# IDE
+.idea/
+
+# Virtual environments
+#venv/
+#.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+training-exercise/employees.csv
+training-exercise/main.py
+training-exercise/Pandas_Exercises.md
+training-exercise/pandas_practice_data.xlsx
+training-exercise/sales.csv
+training-exercise/Untitled.ipynb
