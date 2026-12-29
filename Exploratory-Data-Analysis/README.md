@@ -32,17 +32,10 @@ It includes multiple CSV datasets (stored in `datasets/`) so each notebook can b
   Missing data inspection and practical handling/imputation techniques.
 
 ### Datasets 🧪
-- `datasets/auto-mpg.csv`
-- `datasets/california-housing.csv`
-- `datasets/flights_seaborn.csv`
-- `datasets/healthcare-dataset-stroke-data.csv`
-- `datasets/iris_seaborn.csv`
-- `datasets/marketing-data.csv`
-- `datasets/outlier_detection_dataset.csv`
-- `datasets/students.csv`
-- `datasets/synthetic_stroke_data.csv`
-- `datasets/tips_seaborn.csv`
-- `datasets/titanic_seaborn.csv`
+- 'Exploratory-Data-Analysis/datasets/hotel_bookings.csv'
+
+### kaggle
+- 'https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand'
 
 ## Getting Started 🚀
 
